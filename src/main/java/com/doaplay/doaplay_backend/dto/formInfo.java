@@ -2,8 +2,8 @@ package com.doaplay.doaplay_backend.dto;
 
 import lombok.Data;
 
-@Data 
+@Data
 public class FormInfo {
-    private String seleccionDonante;
-    private String seleccionPaciente;
+    private Integer donante; // índice del donante elegido (null si no elige)
+    private Integer paciente; // índice del paciente elegido
 }
